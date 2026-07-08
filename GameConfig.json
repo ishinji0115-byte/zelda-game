@@ -1,0 +1,44 @@
+{
+  "screen": {
+    "width": 480,
+    "height": 320,
+    "backgroundColor": "#1a1a2e"
+  },
+  "tile": {
+    "size": 16
+  },
+  "input": {
+    "up": "W",
+    "down": "S",
+    "left": "A",
+    "right": "D",
+    "attack": "J",
+    "light": "K",
+    "interact": "E",
+    "pause": "ESC"
+  },
+  "player": {
+    "maxHp": 5,
+    "moveSpeed": 80,
+    "invincibleDurationMs": 1000
+  },
+  "attack": {
+    "durationMs": 150,
+    "cooldownMs": 250,
+    "rangeTiles": 1,
+    "damage": 1
+  },
+  "light": {
+    "radiusTiles": 3
+  },
+  "interact": {
+    "rangeTiles": 1.5
+  },
+  "camera": {
+    "zoom": 1,
+    "followLerp": 0.1
+  },
+  "debug": {
+    "showPhysicsBodies": false
+  }
+}

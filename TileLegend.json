@@ -1,0 +1,6 @@
+{
+  "0": { "name": "grass", "color": "#2f5233", "solid": false },
+  "1": { "name": "path", "color": "#8a7048", "solid": false },
+  "2": { "name": "wall", "color": "#4a4a4a", "solid": true },
+  "3": { "name": "water", "color": "#2b6cb0", "solid": true }
+}

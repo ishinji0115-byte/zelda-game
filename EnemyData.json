@@ -1,0 +1,34 @@
+{
+  "slime": {
+    "name": "スライム",
+    "texture": "enemy_slime",
+    "hp": 2,
+    "moveSpeed": 30,
+    "attackPower": 1,
+    "detectRangeTiles": 4,
+    "attackRangeTiles": 1,
+    "attackWindupMs": 300,
+    "attackCooldownMs": 900,
+    "knockbackResistance": 0,
+    "drops": [
+      { "itemId": "heart", "chance": 0.3 },
+      { "itemId": "coin", "chance": 0.5 }
+    ]
+  },
+  "goblin": {
+    "name": "ゴブリン",
+    "texture": "enemy_goblin",
+    "hp": 3,
+    "moveSpeed": 55,
+    "attackPower": 1,
+    "detectRangeTiles": 5,
+    "attackRangeTiles": 1.2,
+    "attackWindupMs": 200,
+    "attackCooldownMs": 700,
+    "knockbackResistance": 0.2,
+    "drops": [
+      { "itemId": "coin", "chance": 0.6 },
+      { "itemId": "lightShard", "chance": 0.1 }
+    ]
+  }
+}

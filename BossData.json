@@ -1,0 +1,19 @@
+{
+  "guardianOfLight": {
+    "name": "光を喰らう守護者",
+    "texture": "boss_guardian",
+    "hp": 20,
+    "attackRangeTiles": 2,
+    "lightExposureMs": 1000,
+    "vulnerableDurationMs": 3000,
+    "drops": [
+      { "itemId": "lightShard", "chance": 1 },
+      { "itemId": "heart", "chance": 1 }
+    ],
+    "phases": [
+      { "hpThreshold": 1.0, "attackName": "叩き付け", "attackPower": 1, "attackCooldownMs": 1800 },
+      { "hpThreshold": 0.7, "attackName": "突進", "attackPower": 1, "attackCooldownMs": 1400 },
+      { "hpThreshold": 0.3, "attackName": "衝撃波", "attackPower": 2, "attackCooldownMs": 1000 }
+    ]
+  }
+}

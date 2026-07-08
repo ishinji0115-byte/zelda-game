@@ -1,0 +1,20 @@
+{
+  "bgm": {
+    "title": { "type": "sine", "frequency": 220.0, "volume": 0.05 },
+    "village": { "type": "sine", "frequency": 261.63, "volume": 0.04 },
+    "field": { "type": "triangle", "frequency": 293.66, "volume": 0.04 },
+    "boss": { "type": "sawtooth", "frequency": 110.0, "volume": 0.05 },
+    "ending": { "type": "sine", "frequency": 329.63, "volume": 0.04 }
+  },
+  "sfx": {
+    "attack": { "type": "square", "frequency": 440, "durationMs": 80, "volume": 0.15 },
+    "damage": { "type": "sawtooth", "frequency": 180, "durationMs": 150, "volume": 0.15 },
+    "chest": { "type": "sine", "frequency": 523.25, "durationMs": 250, "volume": 0.15 },
+    "decide": { "type": "square", "frequency": 660, "durationMs": 80, "volume": 0.12 },
+    "cancel": { "type": "square", "frequency": 330, "durationMs": 80, "volume": 0.12 },
+    "door": { "type": "triangle", "frequency": 220, "durationMs": 300, "volume": 0.15 },
+    "itemPickup": { "type": "sine", "frequency": 784, "durationMs": 150, "volume": 0.15 },
+    "enemyDefeat": { "type": "sawtooth", "frequency": 140, "durationMs": 200, "volume": 0.15 },
+    "bossHit": { "type": "square", "frequency": 200, "durationMs": 150, "volume": 0.15 }
+  }
+}

@@ -1,0 +1,13 @@
+# 依存パッケージ
+node_modules/
+
+# ビルド成果物
+dist/
+
+# OS/エディタ
+.DS_Store
+.vscode/
+.idea/
+
+# ログ
+npm-debug.log*

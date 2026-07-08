@@ -1,0 +1,26 @@
+{
+  "heart": {
+    "name": "ハート",
+    "category": "consumable",
+    "texture": "item_heart",
+    "effect": { "type": "heal", "amount": 1 }
+  },
+  "coin": {
+    "name": "コイン",
+    "category": "consumable",
+    "texture": "coin",
+    "effect": { "type": "coin", "amount": 1 }
+  },
+  "key": {
+    "name": "鍵",
+    "category": "important",
+    "texture": "item_key",
+    "effect": { "type": "key", "amount": 1 }
+  },
+  "lightShard": {
+    "name": "光の欠片",
+    "category": "collectible",
+    "texture": "item_lightShard",
+    "effect": { "type": "lightShard", "amount": 1 }
+  }
+}
